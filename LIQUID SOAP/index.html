@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Liquid Soap</title>
+
+    <style>
+
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body{
+            background:#f5f9ff;
+            color:#333;
+        }
+
+        header{
+            background:#0077cc;
+            color:white;
+            padding:25px;
+            text-align:center;
+        }
+
+        header h1{
+            font-size:45px;
+        }
+
+        header p{
+            margin-top:10px;
+            font-size:18px;
+        }
+
+        .container{
+            width:90%;
+            max-width:1200px;
+            margin:auto;
+            padding:40px 0;
+        }
+
+        .hero{
+            display:flex;
+            flex-wrap:wrap;
+            align-items:center;
+            justify-content:space-between;
+            gap:30px;
+        }
+
+        .hero-text{
+            flex:1;
+            min-width:300px;
+        }
+
+        .hero-text h2{
+            color:#0077cc;
+            margin-bottom:15px;
+            font-size:35px;
+        }
+
+        .hero-text p{
+            line-height:1.8;
+            font-size:18px;
+        }
+
+        .hero-image{
+            flex:1;
+            min-width:300px;
+            height:350px;
+            border:3px dashed #0077cc;
+            display:flex;
+            justify-content:center;
+            align-items:center;
+            background:white;
+            color:#777;
+            font-size:22px;
+        }
+
+        section{
+            background:white;
+            margin-top:40px;
+            padding:30px;
+            border-radius:12px;
+            box-shadow:0 4px 10px rgba(0,0,0,0.1);
+        }
+
+        section h2{
+            color:#0077cc;
+            margin-bottom:20px;
+            font-size:30px;
+        }
+
+        ul{
+            padding-left:25px;
+        }
+
+        ul li{
+            margin-bottom:12px;
+            font-size:18px;
+        }
+
+        .price-box{
+            text-align:center;
+            padding:30px;
+        }
+
+        .price{
+            font-size:45px;
+            color:#00a86b;
+            font-weight:bold;
+            margin:20px 0;
+        }
+
+        .buy-btn{
+            display:inline-block;
+            background:#0077cc;
+            color:white;
+            padding:15px 35px;
+            text-decoration:none;
+            border-radius:8px;
+            font-size:20px;
+            transition:0.3s;
+        }
+
+        .buy-btn:hover{
+            background:#005fa3;
+        }
+
+        footer{
+            background:#0077cc;
+            color:white;
+            text-align:center;
+            padding:20px;
+            margin-top:40px;
+        }
+
+    </style>
+
+</head>
+<body>
+
+    <header>
+        <h1>Liquid Soap</h1>
+        <p>Strong Cleaning Power for Homes and Businesses</p>
+    </header>
+
+    <div class="container">
+
+        <!-- HERO SECTION -->
+
+        <div class="hero">
+
+            <div class="hero-text">
+                <h2>What is Liquid Soap?</h2>
+
+                <p>
+                    Liquid Soap is a type of detergent that is mixed with water and other cleaning chemicals to form a liquid solution.
+                </p>
+            </div>
+
+            <div class="hero-image">
+                <img src="soap.jpg.png"width="1200px" height="350px">
+                
+            </div>
+
+        </div>
+
+        <!-- BENEFITS -->
+
+        <section>
+
+            <h2>Benefits of Liquid Soap</h2>
+
+            <ul>
+                <li>Easy to use</li>
+                <li>hygienic</li>
+                <li>Safe and gentle on hands</li>
+                <li>Fresh long-lasting fragrance</li>
+                <li>Suitable for home and commercial use</li>
+                <li>Affordable and profitable</li>
+                <li>Keeps surfaces hygienic and germ-free</li>
+            </ul>
+
+        </section>
+
+        <!-- TARGET CUSTOMERS -->
+
+        <section>
+
+            <h2>Target Customers</h2>
+
+            <ul>
+                <li>Families and households</li>
+                <li>Restaurants and hotels</li>
+                <li>Laundry businesses</li>
+                <li>Schools and hospitals</li>
+                <li>Cleaning companies</li>
+                <li>Shops and supermarkets</li>
+            </ul>
+
+        </section>
+
+        <!-- WHY BUY -->
+
+        <section>
+
+            <h2>Why People Should Buy liquid soap</h2>
+
+            <ul>
+                <li>High-quality cleaning performance</li>
+                <li>Trusted by many customers</li>
+                <li>Affordable for everyday use</li>
+                <li>Easy to use and highly effective</li>
+                <li>Multipurpose cleaning solution</li>
+                <li>Excellent value for money</li>
+            </ul>
+
+        </section>
+
+        <!-- PRICE -->
+
+        <section class="price-box">
+
+            <h2>Product Price</h2>
+
+            <div class="price">
+                TZS 1,000
+            </div>
+
+            <p>Available in 1-Litre Bottles</p>
+
+            <br>
+
+            <a href="#" class="buy-btn">Order Now</a>
+
+        </section>
+
+    </div>
+
+    <footer>
+        <p>
+            ©Liquid Soap | Clean Better Every Day
+        </p>
+    </footer>
+
+</body>
+</html>
